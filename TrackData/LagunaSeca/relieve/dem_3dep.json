@@ -1,0 +1,12 @@
+{
+ "west": -121.76677566836041,
+ "south": 36.56977081182871,
+ "east": -121.7400083127658,
+ "north": 36.59876878038954,
+ "width": 480,
+ "height": 520,
+ "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-121.76677566836041%2C36.572668563417075%2C-121.7400083127658%2C36.59587102880117&bboxSR=4326&imageSR=4326&size=480%2C520&format=tiff&pixelType=F32&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&f=image",
+ "south_pedido": 36.572668563417075,
+ "north_pedido": 36.59587102880117,
+ "nota": "El servidor devuelve p\u00edxeles cuadrados en grados: el alto real es ancho/px \u00d7 filas, centrado. Comparado con 409 puntos EPQS: desv\u00edo 0,06 m."
+}

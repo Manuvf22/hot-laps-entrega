@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AsphaltLaguna
+  m_Shader: {fileID: 4800000, guid: eda1794026fb8634ebad58374d60b75e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlbedoA:
+        m_Texture: {fileID: 2800000, guid: 4e8c6d109f8928b4da5c34864aeeb019, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AlbedoB:
+        m_Texture: {fileID: 2800000, guid: 14720c5015bed2e40b893a48610d416a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalA:
+        m_Texture: {fileID: 2800000, guid: 41317a9e10c30194188eb2592cb86fa9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalB:
+        m_Texture: {fileID: 2800000, guid: be5523d11289e9b4ba8cc308cd63c640, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SmoothA:
+        m_Texture: {fileID: 2800000, guid: 1c3cac69b4e10ec459903ebf67e9da47, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SmoothB:
+        m_Texture: {fileID: 2800000, guid: 9624ff4fb18d8134c8652271e73b898a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _MixB: 0.45
+    - _Rubber: 1
+    - _TileA: 3.5
+    - _TileB: 5.3
+    - _Wear: 0.4
+    m_Colors:
+    - _GainA: {r: 7.6, g: 7.4, b: 7.2, a: 1}
+    - _GainB: {r: 5, g: 4.9, b: 4.8, a: 1}
+    - _Tint: {r: 1, g: 0.97, b: 0.93, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

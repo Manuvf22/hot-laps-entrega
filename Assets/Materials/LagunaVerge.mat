@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LagunaVerge
+  m_Shader: {fileID: 4800000, guid: ec894310ac89f1b42a9910d14b239075, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Dry:
+        m_Texture: {fileID: 2800000, guid: 742f5a2b57327544d937186848e144ba, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DryNormal:
+        m_Texture: {fileID: 2800000, guid: 4faf9595a0581f94a81ab21d4e55770d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Green:
+        m_Texture: {fileID: 2800000, guid: 15944413592155043a1007989710df20, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenNormal:
+        m_Texture: {fileID: 2800000, guid: a3d5d385dfb0f5643b5b848ebc8bc1b8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Guide:
+        m_Texture: {fileID: 2800000, guid: 8ba6288b50dd01b46b2e5c3e97957c5c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Soil:
+        m_Texture: {fileID: 2800000, guid: d270b0f0c7cb69048b160c8a6088bb44, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SoilNormal:
+        m_Texture: {fileID: 2800000, guid: 81c03dee9f6dce34a8fcd012363713a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Fade: 1
+    - _Tile: 4
+    - _UseGuide: 1
+    m_Colors:
+    - _Balance: {r: 0.92, g: 0.12, b: 0, a: 0}
+    - _DryTint: {r: 1.25, g: 1.12, b: 0.85, a: 1}
+    - _GreenTint: {r: 0.75, g: 0.85, b: 0.55, a: 1}
+    - _GuideRect: {r: -1225, g: -1575, b: 2375, a: 3205}
+    - _GuideTint: {r: 1.12, g: 1.04, b: 0.88, a: 1}
+    - _SoilTint: {r: 1.55, g: 1.7, b: 1.65, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

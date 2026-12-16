@@ -1,0 +1,37 @@
+OSM: 205 nodos, largo crudo 3600.9 m; remuestreo cada 2.0 m y media móvil de ±6 m: 1800 puntos
+  T2: s≈1246–1384 m, -194° (izq), Rmín 33 m
+  T3: s≈1572–1654 m, +91° (der), Rmín 41 m
+  T4: s≈1836–1918 m, +69° (der), Rmín 54 m
+  T5: s≈2316–2446 m, -110° (izq), Rmín 46 m
+  T6: s≈2752–2790 m, -51° (izq), Rmín 28 m
+  T7: s≈3180–3206 m, +12° (der), Rmín 111 m
+  T8: s≈3258–3308 m, -99° (izq), Rmín 18 m
+  T8A: s≈3312–3360 m, +72° (der), Rmín 25 m
+  T9: s≈3434–6 m, -107° (izq), Rmín 47 m
+  T10: s≈182–256 m, +77° (der), Rmín 44 m
+  T11: s≈482–536 m, -117° (izq), Rmín 16 m
+  T1: quiebre en s≈1054 m, Rmín 130 m
+Meta s = 100 m; S1 hasta salida T4 s = 1214 m; S2 hasta salida 8A s = 2656 m
+Altura: 360 puntos de USGS 3DEP (EPQS)
+
+Validación (WeatherTech Raceway Laguna Seca):
+  [OK] Largo (m): 3600.4  (objetivo 3602 ±2 % (3530–3674))
+  [OK] Desnivel total (m): 54.9  (objetivo 55 ±8)
+  [OK] Bajada del Corkscrew en 140 m (m): 18.3 desde s = 2584  (objetivo ~18)
+  [OK] Sentido: antihorario  (objetivo antihorario)
+  [OK] Separación mínima entre tramos (m): 41.2 (s = 3374 y 3434)  (objetivo > 12 (sin autointersecciones))
+  [OK] Pendiente máxima (%): 17.4 (sube 12.8, baja 17.4; s = 2622)  (objetivo < 20)
+  Subida al T6 (150 puntos = 300 m antes de su salida): +12.2 m
+  Altura sobre el punto más bajo: meta 4.2 m, máx 54.9 m
+  Fuente de altura: USGS 3DEP (EPQS)
+  Tierra afuera de T2: s 542–680 m, lado derecho
+  Tierra afuera de T3: s 868–950 m, lado izquierdo
+  Tierra afuera de T4: s 1132–1214 m, lado izquierdo
+  Tierra afuera de T5: s 1612–1742 m, lado derecho
+  Tierra afuera de T6: s 2048–2086 m, lado derecho
+  Tierra afuera de T8: s 2554–2604 m, lado derecho
+  Tierra afuera de T8A: s 2608–2656 m, lado izquierdo
+  Tierra afuera de T9: s 2730–2902 m, lado derecho
+  Tierra afuera de T10: s 3078–3152 m, lado izquierdo
+  Tierra afuera de T11: s 3378–3432 m, lado derecho
+Guardado E:\PROGRAMACION\PROYECTOS DE UNITY\HOT LAPS SIMULATOR\Assets\Resources\Tracks\laguna_seca.json

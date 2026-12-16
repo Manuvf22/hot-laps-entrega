@@ -1,0 +1,5 @@
+nivel: pico -30.0 dBFS, RMS -38.8 dBFS, muestras saturadas 0
+clics y discontinuidades: 0
+tonos puros sobre 2 kHz: 0 % del tiempo
+tono más destacado (>300 Hz): 1023 Hz, +32 dB, 100 % del tiempo
+planitud espectral 300-6000 Hz: 0.003 (cerca de 0 = chiflido; alta = ruido)

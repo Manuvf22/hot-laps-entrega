@@ -1,0 +1,67 @@
+{
+  "usadas": [
+    {
+      "archivo": "fuentes/mx5_eunos_revving.mp3",
+      "titulo": "Eunos Roadster revving",
+      "autor": "Walter_Odington",
+      "link": "https://freesound.org/s/18620/",
+      "licencia": "CC0 1.0",
+      "uso": "loops de 2000 a 7000 rpm"
+    },
+    {
+      "archivo": "fuentes/mx5_start_stop_interior.mp3",
+      "titulo": "Mazda MX-5 start and stop, interior",
+      "autor": "TurboTheSergal",
+      "link": "https://freesound.org/s/523351/",
+      "licencia": "CC BY 4.0",
+      "uso": "loop de ralentí (1325 rpm)"
+    },
+    {
+      "archivo": "fuentes/escort_auto5_aceleracion.mp3",
+      "titulo": "auto5.wav (Ford Escort Mk3 1985, 1.6, aceleración a fondo)",
+      "autor": "escortmarius",
+      "link": "https://freesound.org/s/141459/",
+      "licencia": "CC0 1.0",
+      "uso": "loops mx5_b (3000 a 7000 rpm), loops_escort.py; es el 'grabado' del MX-5"
+    }
+  ],
+  "descartadas": [
+    {
+      "archivo": "fuentes/mx5_start_stop_exterior.mp3",
+      "autor": "TurboTheSergal",
+      "link": "https://freesound.org/s/523352/",
+      "licencia": "CC BY 4.0",
+      "motivo": "mismo ralentí desde afuera; se usó el de adentro"
+    },
+    {
+      "archivo": "fuentes/bmwm3_01.mp3",
+      "autor": "ikbenraar",
+      "link": "https://freesound.org/s/415275/",
+      "licencia": "CC BY 4.0",
+      "motivo": "no es el motor S14 del M3 E30"
+    },
+    {
+      "archivo": "fuentes/bmwm3_02.mp3",
+      "autor": "ikbenraar",
+      "link": "https://freesound.org/s/415276/",
+      "licencia": "CC BY 4.0",
+      "motivo": "no es el motor S14 del M3 E30"
+    },
+    {
+      "archivo": "(no guardado) escort_auto3",
+      "autor": "escortmarius",
+      "link": "https://freesound.org/s/141267/",
+      "licencia": "CC0 1.0",
+      "motivo": "manejo en ciudad, sin barrido limpio"
+    },
+    {
+      "archivo": "(no guardado) cobalt_rev",
+      "autor": "erik90",
+      "link": "https://freesound.org/s/181460/",
+      "licencia": "CC0 1.0",
+      "motivo": "acelerones en vacío, poco rango"
+    }
+  ],
+  "falta_para_el_m3": "Grabación a bordo de un M3 E30 (motor S14) a fondo, de 1000 a 7250 rpm, sin voces ni música, y el mismo barrido soltando el acelerador.",
+  "falta_para_el_mx5": "Grabación a bordo de un MX-5 NA 1.6 en banco o en pista: cuarta marcha a fondo de 1500 a 7000 rpm y el mismo barrido soltando, con el micrófono quieto cerca del escape, sin voces, música ni viento."
+}

@@ -1,0 +1,9 @@
+{
+ "west": -121.76677566836041,
+ "south": 36.56976738011645,
+ "east": -121.7400083127658,
+ "north": 36.59876878038954,
+ "width": 2600,
+ "height": 2817,
+ "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-121.76677566836041%2C36.56977081182871%2C-121.7400083127658%2C36.59876878038954&bboxSR=4326&imageSR=4326&size=2600%2C2817&format=jpg&f=image"
+}

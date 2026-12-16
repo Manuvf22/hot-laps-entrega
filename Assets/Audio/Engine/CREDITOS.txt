@@ -1,0 +1,13 @@
+Sonido del motor (Fase 9d)
+
+Los loops de Resources/Engine se armaron por síntesis granular a partir de:
+"Mazda MX-5 Miata - engine and exhaust sound (YouTube wKeTXxwpkS0)"
+Autor: Ride in Japan (YouTube)
+Fuente: https://commons.wikimedia.org/w/index.php?curid=202126459
+Licencia: Creative Commons Atribución 3.0 (CC BY 3.0) https://creativecommons.org/licenses/by/3.0/
+
+Cambios: se recortaron granos de 4 ciclos de encendido alrededor de cada rpm (subiendo = con carga "on",
+bajando = sin carga "off"), se ajustó su tono a la rpm del nombre y se superpusieron en loops de 1,5 s.
+El número del nombre es la rpm medida del loop.
+
+El ralentí (on_834 / off_834) es un tramo continuo de la grabación (8,6 s a 16,3 s) con fundido cruzado de 0,4 s para que haga loop.

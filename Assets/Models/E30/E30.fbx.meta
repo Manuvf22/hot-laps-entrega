@@ -1,0 +1,226 @@
+fileFormatVersion: 2
+guid: b52d37d30d7cb2d40a6c428a06311129
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: E30_LightClear
+    second: {fileID: 2100000, guid: 19525ce899fbecc43a02b32e3a756a10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: E30_LightRear
+    second: {fileID: 2100000, guid: cf238c94367e4d04c8f61c78494f8b6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: E30_TailGlass
+    second: {fileID: 2100000, guid: 274e970b89e53c842a8686f411c6789f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990BadgeA_Material1
+    second: {fileID: 2100000, guid: 8071a79d0fed2864b9f90f8846fb2612, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990Base_Material1
+    second: {fileID: 2100000, guid: 9af7dce402e3928488158d41eb42833b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990Coloured_Material1
+    second: {fileID: 2100000, guid: 3ef95ee160bcfb04bad0fc0d114cf1b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha1A_Material1
+    second: {fileID: 2100000, guid: b2183adeb69eebd4ca6aedf3913d0a42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha2A_Material1
+    second: {fileID: 2100000, guid: 2bb74ccf6a4374a43b0cd74ea2fbf9c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha3A_Material1
+    second: {fileID: 2100000, guid: c5fe1fe5da03cdf4d9f6933dbdde2f6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha4A_Material1
+    second: {fileID: 2100000, guid: aa36ced38fa28404e8ee30796b1b48d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha5A_Material1
+    second: {fileID: 2100000, guid: 794f445a77a7ff24a8d0721c092c34e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha6A_Material1
+    second: {fileID: 2100000, guid: 20acfd86d9529f9438539e97aa75321e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha7A_Material1
+    second: {fileID: 2100000, guid: 2fa87fb7237cff84f909856c0654bce7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha8A_Material1
+    second: {fileID: 2100000, guid: e21b6410d73238a49a89672b8fed9e0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990GrilleNoAlpha9A_Material1
+    second: {fileID: 2100000, guid: dfde4cccbd5c273439244497b51580b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990InteriorA_Material1
+    second: {fileID: 2100000, guid: b0238e9994fbc5c45b61e585b1a5486e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990LightA_Material1
+    second: {fileID: 2100000, guid: f2df14d8d04bf12418473ecfff82bcc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990ManufacturerPlateA_Material1
+    second: {fileID: 2100000, guid: 156468914126fbd438cefa577afc1275, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990Paint_Material1
+    second: {fileID: 2100000, guid: 12b35eaf271f5ba45897fe4f5a060603, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990Window_Material1
+    second: {fileID: 2100000, guid: d7ca4bea4a0c39747ab232f5fc236918, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990_CallipersCalliperA_Zone_Material1
+    second: {fileID: 2100000, guid: 7ac9bc7af41a79948b0548f0b4f2a7c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_M3SportEvoE30_1990_Wheel1A_3D_3DWheel1A_Material1
+    second: {fileID: 2100000, guid: a21cec8475e816d4f96b5490b8dd230f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: orange_glass
+    second: {fileID: 2100000, guid: 33e3fd53cce00124a962b702b448d549, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

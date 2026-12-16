@@ -1,0 +1,4 @@
+Texturas y cielo: Poly Haven (polyhaven.com), licencia CC0.
+- asphalt_02 (Rob Tuytel)
+- leafy_grass
+- je_gray_park (Greg Zaal), HDRI
