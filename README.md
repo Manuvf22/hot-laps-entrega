@@ -4,7 +4,7 @@
 
 Simulador de conducción contra el reloj: dos autos (Mazda MX-5 NA 1.6 y BMW M3 E30 Sport Evolution) en dos circuitos
 (uno propio y WeatherTech Raceway Laguna Seca). Proyecto final de Simuladores (UAI).
-Unity 6.3 LTS, URP, física propia (sin WheelCollider). La explicación de la física está en [COMO_FUNCIONA.pdf](COMO_FUNCIONA.pdf).
+Unity 6.3 LTS, URP, física propia (sin WheelCollider). La explicación de la física está en [COMO_FUNCIONA.pdf](COMO_FUNCIONA.pdf). Cómo se hicieron las pistas: [PRODUCCION.pdf](PRODUCCION.pdf).
 
 ## Cómo correrlo
 
